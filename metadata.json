@@ -1,0 +1,6 @@
+{
+  "name": "Pavao Cleaning Solutions",
+  "description": "Premium residential and commercial cleaning services in Mississauga, Oakville, and the Greater Toronto Area. Detail-oriented and pet-friendly cleaning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

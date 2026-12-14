@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="57" fill="#C9F0E1" stroke="#174B3B" stroke-width="3"/>
+  <circle cx="60" cy="60" r="50" stroke="#8EBAA4" stroke-width="1.25" stroke-dasharray="3 3"/>
+  <path d="M60 22C60 22 48 34 48 45C48 51.6274 53.3726 57 60 57C66.6274 57 72 51.6274 72 45C72 34 60 22 60 22Z" fill="#174B3B"/>
+  <path d="M60 28V54M60 40L67 34M60 45L53 39" stroke="#C9F0E1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31 35L33 40L38 42L33 44L31 49L29 44L24 42L29 40L31 35Z" fill="#174B3B"/>
+  <path d="M89 35L90.5 38.5L94 40L90.5 41.5L89 45L87.5 41.5L84 40L87.5 38.5L89 35Z" fill="#C5A96E"/>
+  <text x="60" y="79" text-anchor="middle" fill="#174B3B" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="22" letter-spacing="2">PAVAO</text>
+  <text x="60" y="92" text-anchor="middle" fill="#28775D" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="6.8" letter-spacing="1.6">CLEANING SOLUTIONS</text>
+</svg>

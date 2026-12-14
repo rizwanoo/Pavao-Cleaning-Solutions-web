@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --pavao-mint: #C9F0E1;
+  --pavao-forest: #174B3B;
+  --pavao-pine: #0E3428;
+  --pavao-sage: #8EBAA4;
+  --pavao-emerald: #28775D;
+  --pavao-champagne: #D9C7A9;
+  --pavao-aqua: #A9DFD5;
+  --pavao-gold: #C5A96E;
+  --pavao-ivory: #FAF9F4;
+  --pavao-soft-mint: #EAF7F0;
+  --pavao-light-sage: #EFF4EF;
+  --pavao-charcoal: #1E2C26;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--pavao-charcoal);
+    background-color: var(--pavao-ivory);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Bricolage Grotesque", -apple-system, BlinkMacSystemFont, sans-serif;
+    text-wrap: balance;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--pavao-emerald);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-shadow-hero {
+  text-shadow: 0 2px 18px rgba(10, 34, 26, 0.42);
+}
+
+.text-shadow-nav {
+  text-shadow: 0 1px 8px rgba(10, 34, 26, 0.52);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
